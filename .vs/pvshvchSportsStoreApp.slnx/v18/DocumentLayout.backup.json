@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|e:\\\u043A\u043A\u0442\\\u043C\u0434\u043A 06.01, 07.01 \u0438 06.02\\microsoft visual studio\\\u043E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0441\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchsportsstoreapp\\pvshvchsportsstoreapp\\productmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\productmanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|e:\\\u043A\u043A\u0442\\\u043C\u0434\u043A 06.01, 07.01 \u0438 06.02\\microsoft visual studio\\\u043E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0441\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchsportsstoreapp\\pvshvchsportsstoreapp\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|e:\\\u043A\u043A\u0442\\\u043C\u0434\u043A 06.01, 07.01 \u0438 06.02\\microsoft visual studio\\\u043E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0441\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchsportsstoreapp\\pvshvchsportsstoreapp\\productmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\productmanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|e:\\\u043A\u043A\u0442\\\u043C\u0434\u043A 06.01, 07.01 \u0438 06.02\\microsoft visual studio\\\u043E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0441\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchsportsstoreapp\\pvshvchsportsstoreapp\\addandedit_productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\addandedit_productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchsportsstoreapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchsportsstoreapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|e:\\\u043A\u043A\u0442\\\u043C\u0434\u043A 06.01, 07.01 \u0438 06.02\\microsoft visual studio\\\u043E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0441\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchsportsstoreapp\\pvshvchsportsstoreapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|e:\\\u043A\u043A\u0442\\\u043C\u0434\u043A 06.01, 07.01 \u0438 06.02\\microsoft visual studio\\\u043E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0441\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchsportsstoreapp\\pvshvchsportsstoreapp\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27DD40B5-B19A-4736-9583-7B18DCF7C241}|pvshvchSportsStoreApp\\pvshvchSportsStoreApp.csproj|solutionrelative:pvshvchsportsstoreapp\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\Model1.edmx",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\Model1.edmx",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-03-11T10:52:58.509Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ADDandEDIT_ProductWindow.xaml",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\ADDandEDIT_ProductWindow.xaml",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\ADDandEDIT_ProductWindow.xaml",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\ADDandEDIT_ProductWindow.xaml",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\ADDandEDIT_ProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T10:52:10.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductManagementWindow.xaml",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\ProductManagementWindow.xaml",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\ProductManagementWindow.xaml",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\ProductManagementWindow.xaml",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\ProductManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T10:43:12.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\Categories.cs",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\Categories.cs",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\Categories.cs",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\Categories.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:42:38.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Users.cs",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\Users.cs",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\Users.cs",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\Users.cs",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:41:12.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T16:25:18.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductManagementWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\ProductManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\ProductManagementWindow.xaml.cs",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\ProductManagementWindow.xaml.cs",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\ProductManagementWindow.xaml.cs",
+              "ViewState": "AgIAAKABAAAAAAAAAAAUwM4BAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:09:08.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pvshvchSportsStoreApp\\MainWindow.xaml",
+              "ToolTip": "E:\\\u041A\u041A\u0422\\\u041C\u0414\u041A 06.01, 07.01 \u0438 06.02\\Microsoft Visual Studio\\\u041E\u0431\u0449\u0438\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 (\u0441 07.02.26)\\\u041F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0027\u0027\u0421\u043F\u043E\u0440\u0442\u0438\u0432\u043D\u044B\u0439 \u041C\u0430\u0433\u0430\u0437\u0438\u043D\u0027\u0027\\pvshvchSportsStoreApp\\pvshvchSportsStoreApp\\MainWindow.xaml",
+              "RelativeToolTip": "pvshvchSportsStoreApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T10:03:56.862Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
